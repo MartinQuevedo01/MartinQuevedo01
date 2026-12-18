@@ -53,6 +53,10 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 - **Portal de aplicaciones**: centraliza las herramientas de la empresa y la gestión de accesos (`Python` `Streamlit`).
 - **Reporting e integraciones**: reportes operativos e intercambio de datos entre sistemas.
 
+**Primeros proyectos**
+
+- **Oeste Growers Club (OGC)**: mi primer desarrollo y mi primer proyecto colaborativo en producción. Lo planificamos a medida en Figma, detalle por detalle, y lo replicamos para una ONG cannábica que fue nuestro primer cliente pago. Hecho en equipo con [0220facu](https://github.com/0220facu) e [ileanagomez](https://github.com/ileanagomez) (`React` `Vite` `Bootstrap` `Firebase`).
+
 Públicos: [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas) (sistema de gestión para un salón de eventos) y [Heladería](https://github.com/MartinQuevedo01/Heladeria) (sistema para una heladería, en C#).
 
 ---
