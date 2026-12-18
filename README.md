@@ -44,7 +44,7 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 - **InfectoMendez**: mi proyecto más ambicioso, desarrollado íntegramente por mí. Sistema de gestión de pacientes con VIH, diseñado según la normativa argentina de VIH y de protección de los datos de los pacientes (`PHP`).
 - **MAP (Módulo de Atención Personalizada)**: migración a web del sistema de atención y trámites de afiliados en las sedes (`Node.js` `Express` `SQL Server`).
 - **Compras y Contrataciones**: gestión de órdenes de compra y contrataciones de la obra social, con circuito de aprobaciones. Reemplaza un sistema de escritorio heredado (`Node.js` `Express` `SQL Server`).
-- **Raconto**: sistema de información contable.
+- **Raconto**: sistema de información contable (`VB.NET`).
 
 **Trabajo actual** (internos)
 
