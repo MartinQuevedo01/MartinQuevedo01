@@ -28,7 +28,7 @@ Antes desarrollé sistemas internos en ObSBA.
 
 **Bases de datos:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logoColor=white)
 
-**También trabajo con:** `Flask` `SQLAlchemy` `VB.NET` `Streamlit` `Docker` `Nginx` `Caddy` `GitHub Actions` `Linux` `Windows Server` `PowerShell`
+**También trabajo con:** `Flask` `SQLAlchemy` `VB.NET` `Streamlit` `Bootstrap` `Firebase` `Figma` `Docker` `Nginx` `Caddy` `GitHub Actions` `Linux` `Windows Server` `PowerShell`
 
 ## Proyectos destacados
 
