@@ -42,6 +42,7 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 **Salud y obra social (ObSBA)**
 
 - **InfectoMendez**: mi proyecto más ambicioso, desarrollado íntegramente por mí. Sistema de gestión de pacientes con VIH, diseñado según la normativa argentina de VIH y de protección de los datos de los pacientes (`PHP`).
+- **MAP (Módulo de Atención Personalizada)**: migración a web del sistema de atención y trámites de afiliados en las sedes (`Node.js` `Express` `SQL Server`).
 
 **Trabajo actual** (internos)
 
