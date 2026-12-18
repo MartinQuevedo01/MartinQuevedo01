@@ -45,4 +45,4 @@ Públicos: [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fi
 
 ### 🇬🇧 In English
 
-Full stack developer with 3+ years building web systems: internal tools, SaaS products and client applications. Founder & PM at **itu.devs**, where we build custom software for small and medium businesses. Software Development technician, currently studying Information Systems Engineering at UAI (Argentina).
+Full stack developer with 3+ years building enterprise systems, SaaS products and web applications, from requirements and database design to integration and production deployment. Currently working in the IT department of an agribusiness company, and founder & PM at **itu.devs**, where we build custom software for small and medium businesses. Software Development technician (CRUI), studying Information Systems Engineering at UAI (Argentina).
