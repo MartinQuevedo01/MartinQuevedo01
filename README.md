@@ -97,4 +97,20 @@ Most of my work lives in private repos, so here is what each project is about, w
 - **MiAuto**: management system for car repair shops.
 - **T&A Abogados**: website for a law firm, built with [Joaquín Alcalaya](https://github.com/cocoide23).
 
+**Healthcare (ObSBA)**: all built by me.
+
+- **InfectoMendez**: my most ambitious project, built entirely by me. A management system for patients living with HIV, designed around Argentina's HIV regulations and patient data protection.
+- **MAP (Módulo de Atención Personalizada)**: web migration of the system used at the branches to serve members and handle their requests.
+- **Compras y Contrataciones**: purchasing and contracting management with an approval workflow, replacing a legacy desktop system.
+- **Raconto**: accounting information system.
+
+**Current job** (internal)
+
+- **Application portal**: brings together the company's tools and access management.
+- **Reporting & integrations**: operational reports and data exchange between systems.
+
+**Early projects**
+
+- **Oeste Growers Club (OGC)**: my first project and my first collaborative project in production. We designed it in Figma down to the last detail and then adapted it for a cannabis NGO, our first paying client. Built with [0220facu](https://github.com/0220facu) and [ileanagomez](https://github.com/ileanagomez).
+
 </details>
