@@ -1,10 +1,24 @@
 # Hola, soy Franco Martín Quevedo 👋
 
-Desarrollador full stack. Hace más de 3 años que armo sistemas web: herramientas internas, productos SaaS y aplicaciones para clientes.
+**Full Stack Developer · Integración de sistemas y bases de datos · Founder de itu.devs**
 
+Desarrollo sistemas empresariales, productos SaaS y aplicaciones web desde hace más de 3 años. Me ocupo del ciclo completo: relevamiento, arquitectura, base de datos, desarrollo, integración con otros sistemas y puesta en producción.
+
+- 💼 Desarrollador full stack en el área de Sistemas de una empresa agroindustrial.
 - 🏢 Founder & PM de **itu.devs**, donde desarrollamos software a medida para pymes.
-- 🎓 Técnico Superior en Desarrollo de Software. Estudio Ingeniería en Sistemas Informáticos en la UAI.
+- 🎓 Técnico Superior en Desarrollo de Software (CRUI). Estudio Ingeniería en Sistemas Informáticos en la UAI.
 - 📍 Argentina.
+
+## Experiencia
+
+En mi trabajo actual:
+
+- Desarrollo y mantenimiento de aplicaciones internas, con autenticación, roles y permisos.
+- Administración de bases de datos SQL Server y PostgreSQL.
+- Integración con el ERP, procesos ETL y reportes operativos.
+- Automatización de procesos y despliegue en servidores Windows y Linux.
+
+Antes desarrollé sistemas internos en ObSBA.
 
 ## Stack
 
