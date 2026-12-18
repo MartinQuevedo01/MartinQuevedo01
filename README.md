@@ -14,6 +14,11 @@ Desarrollador full stack. Hace más de 3 años que armo sistemas web: herramient
 
 **Bases de datos:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?logoColor=white)
 
+## Proyectos públicos
+
+- [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas): sistema de gestión para un salón de eventos.
+- [Heladería](https://github.com/MartinQuevedo01/Heladeria): sistema para una heladería, en C#.
+
 ## itu.devs
 
 Desarrollamos sistemas según lo que necesita cada cliente, con foco en pymes. Algunos de nuestros productos son **Che Goloso** y **MiAuto**.
