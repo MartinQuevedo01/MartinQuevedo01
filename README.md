@@ -30,16 +30,16 @@ Antes desarrollé sistemas internos en ObSBA.
 
 **También trabajo con:** `Flask` `SQLAlchemy` `Streamlit` `Docker` `Nginx` `Caddy` `GitHub Actions` `Linux` `Windows Server` `PowerShell`
 
-## Proyectos públicos
+## Proyectos destacados
 
-- [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas): sistema de gestión para un salón de eventos.
-- [Heladería](https://github.com/MartinQuevedo01/Heladeria): sistema para una heladería, en C#.
+Casi todo lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos.
 
-## itu.devs
+- **FitnessPoint**: SaaS multi-tenant de gestión de gimnasios, desarrollado junto a Punto Conectado (`React` `Node.js` `TypeScript` `PostgreSQL` `Prisma`).
+- **Che Goloso**: sistema de punto de venta e inventario para comercios, de itu.devs.
+- **Portal de aplicaciones** (interno): centraliza las herramientas de la empresa y la gestión de accesos (`Python` `Streamlit`).
+- **Reporting e integraciones** (interno): reportes operativos e intercambio de datos entre sistemas.
 
-Desarrollamos sistemas según lo que necesita cada cliente, con foco en pymes. Algunos de nuestros productos son **Che Goloso** y **MiAuto**.
-
-La mayoría de mis repos son privados porque son proyectos de clientes; acá queda lo que se puede compartir.
+Públicos: [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas) (sistema de gestión para un salón de eventos) y [Heladería](https://github.com/MartinQuevedo01/Heladeria) (sistema para una heladería, en C#).
 
 ---
 
