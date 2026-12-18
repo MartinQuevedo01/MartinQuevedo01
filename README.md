@@ -42,7 +42,7 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 - **MiAuto**: gestión de talleres mecánicos de autos, de itu.devs.
 - **T&A Abogados**: sitio institucional para un estudio jurídico, de itu.devs, junto a Joaquín Alcalaya (`React` `Vite` `Express`).
 
-**Salud y obra social (ObSBA)**
+**Salud y obra social (ObSBA)**: todos desarrollados por mí.
 
 - **InfectoMendez**: mi proyecto más ambicioso, desarrollado íntegramente por mí. Sistema de gestión de pacientes con VIH, diseñado según la normativa argentina de VIH y de protección de los datos de los pacientes (`PHP`).
 - **MAP (Módulo de Atención Personalizada)**: migración a web del sistema de atención y trámites de afiliados en las sedes (`Node.js` `Express` `SQL Server`).
