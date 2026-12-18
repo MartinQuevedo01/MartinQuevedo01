@@ -85,4 +85,16 @@ At my current job:
 
 Before that, I built internal systems at ObSBA.
 
+#### Featured projects
+
+Most of my work lives in private repos, so here is what each project is about, with no code or internal data. The tech stack for each one is listed in the Spanish version above.
+
+**Products**
+
+- **FitnessPoint**: multi-tenant SaaS for gym management, a joint project between Punto Conectado and itu.devs where I'm the lead developer, together with [Belén De Franchi](https://github.com/Belendefranchi). It marked my return to hands-on development after working as a PM on other projects.
+- **Che Goloso**: the first project built under the itu.devs structure, together with Mondra. Point of sale and inventory system for a candy store, in production with a paying client.
+- **MiMo!**: management system for motorcycle repair shops, with a portal where customers track their bike and approve the quote through a link. Each shop turns on the modules it pays for.
+- **MiAuto**: management system for car repair shops.
+- **T&A Abogados**: website for a law firm, built with [Joaquín Alcalaya](https://github.com/cocoide23).
+
 </details>
