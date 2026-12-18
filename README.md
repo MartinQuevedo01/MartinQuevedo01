@@ -34,10 +34,19 @@ Antes desarrollé sistemas internos en ObSBA.
 
 Casi todo lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos.
 
+**Productos**
+
 - **FitnessPoint**: SaaS multi-tenant de gestión de gimnasios, desarrollado junto a Punto Conectado (`React` `Node.js` `TypeScript` `PostgreSQL` `Prisma`).
 - **Che Goloso**: sistema de punto de venta e inventario para comercios, de itu.devs.
-- **Portal de aplicaciones** (interno): centraliza las herramientas de la empresa y la gestión de accesos (`Python` `Streamlit`).
-- **Reporting e integraciones** (interno): reportes operativos e intercambio de datos entre sistemas.
+
+**Salud y obra social (ObSBA)**
+
+- **InfectoMendez**: mi proyecto más ambicioso, desarrollado íntegramente por mí. Sistema de gestión de pacientes con VIH, diseñado según la normativa argentina de VIH y de protección de los datos de los pacientes (`PHP`).
+
+**Trabajo actual** (internos)
+
+- **Portal de aplicaciones**: centraliza las herramientas de la empresa y la gestión de accesos (`Python` `Streamlit`).
+- **Reporting e integraciones**: reportes operativos e intercambio de datos entre sistemas.
 
 Públicos: [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas) (sistema de gestión para un salón de eventos) y [Heladería](https://github.com/MartinQuevedo01/Heladeria) (sistema para una heladería, en C#).
 
