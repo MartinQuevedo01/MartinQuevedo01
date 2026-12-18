@@ -36,7 +36,7 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 
 **Productos**
 
-- **FitnessPoint**: SaaS multi-tenant de gestión de gimnasios, desarrollado junto a Punto Conectado (`React` `Node.js` `TypeScript` `PostgreSQL` `Prisma`).
+- **FitnessPoint**: SaaS multi-tenant de gestión de gimnasios, un proyecto conjunto de Punto Conectado e itu.devs en el que soy el desarrollador principal, en colaboración con [Belén De Franchi](https://github.com/Belendefranchi). Marcó mi vuelta al desarrollo después de trabajar como PM en otros proyectos (`React` `Node.js` `TypeScript` `PostgreSQL` `Prisma`).
 - **Che Goloso**: sistema de punto de venta e inventario para comercios, de itu.devs.
 - **MiMo!**: gestión de talleres de motos, con un portal donde el cliente sigue el estado de su moto y aprueba el presupuesto desde un enlace. Cada taller habilita los módulos que contrata (`React` `Express` `TypeScript` `PostgreSQL` `Prisma`).
 - **MiAuto**: gestión de talleres mecánicos de autos, de itu.devs.
