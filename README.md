@@ -24,3 +24,9 @@ Desarrollador full stack. Hace más de 3 años que armo sistemas web: herramient
 Desarrollamos sistemas según lo que necesita cada cliente, con foco en pymes. Algunos de nuestros productos son **Che Goloso** y **MiAuto**.
 
 La mayoría de mis repos son privados porque son proyectos de clientes; acá queda lo que se puede compartir.
+
+---
+
+### 🇬🇧 In English
+
+Full stack developer with 3+ years building web systems: internal tools, SaaS products and client applications. Founder & PM at **itu.devs**, where we build custom software for small and medium businesses. Software Development technician, currently studying Information Systems Engineering at UAI (Argentina).
