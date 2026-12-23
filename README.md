@@ -32,7 +32,7 @@ Antes desarrollé sistemas internos en ObSBA.
 
 ## Proyectos destacados
 
-Casi todo lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos.
+Casi todo lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos. Los que podés probar en línea están en [Proyectos públicos](#proyectos-públicos).
 
 **Productos**
 
@@ -58,7 +58,12 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 
 - **Oeste Growers Club (OGC)**: mi primer desarrollo y mi primer proyecto colaborativo en producción. Lo planificamos a medida en Figma, detalle por detalle, y lo replicamos para una ONG cannábica que fue nuestro primer cliente pago. Hecho en equipo con [0220facu](https://github.com/0220facu) e [ileanagomez](https://github.com/ileanagomez) (`React` `Vite` `Bootstrap` `Firebase`).
 
-Públicos: [Salones de Fiestas](https://github.com/MartinQuevedo01/Salones-de-Fiestas) (sistema de gestión para un salón de eventos) y [Heladería](https://github.com/MartinQuevedo01/Heladeria) (sistema para una heladería, en C#).
+## Proyectos públicos
+
+Estos dos se pueden probar desde el navegador, sin instalar nada:
+
+- **Salones de Fiestas**: gestión de un salón de eventos, con agenda, presupuestos en PDF, señas y pagos, invitados y mesas, y tablero de ingresos (`Laravel` `PHP` `SQLite`). **[Probar la demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Código](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
+- **Heladería**: control de stock con una lista enlazada programada desde cero. Tiene versión de escritorio para Windows y una demo web que muestra cómo cambian los punteros (`C#` `.NET` `Windows Forms`). **[Probar la demo](https://martinquevedo01.github.io/Heladeria/)** · [Código](https://github.com/MartinQuevedo01/Heladeria)
 
 ---
 
@@ -112,5 +117,12 @@ Most of my work lives in private repos, so here is what each project is about, w
 **Early projects**
 
 - **Oeste Growers Club (OGC)**: my first project and my first collaborative project in production. We designed it in Figma down to the last detail and then adapted it for a cannabis NGO, our first paying client. Built with [0220facu](https://github.com/0220facu) and [ileanagomez](https://github.com/ileanagomez).
+
+#### Public projects
+
+You can try both in your browser, with nothing to install (the apps are in Spanish):
+
+- **Salones de Fiestas**: management system for an event venue, with a booking calendar, PDF quotes, deposits and payments, guest lists and seating, and an income dashboard (`Laravel` `PHP` `SQLite`). **[Live demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Code](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
+- **Heladería**: stock control for an ice cream shop, built on a linked list written from scratch. It has a Windows desktop version and a web demo that shows how the pointers change (`C#` `.NET` `Windows Forms`). **[Live demo](https://martinquevedo01.github.io/Heladeria/)** · [Code](https://github.com/MartinQuevedo01/Heladeria)
 
 </details>
