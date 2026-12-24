@@ -34,6 +34,7 @@ Antes desarrollé sistemas internos en ObSBA.
 
 Se pueden probar desde el navegador, sin instalar nada:
 
+- **En marcha**: mantenimiento de una planta de gas. Muestra qué equipo está parado, quién lo repara y qué repuesto falta, y quien hace el trabajo lo registra desde un celular que sigue andando sin señal (`React` `Node.js` `TypeScript` `PostgreSQL`). **[Probar la demo](https://martinquevedo01.github.io/en-marcha/)** · [Código](https://github.com/MartinQuevedo01/en-marcha)
 - **Telemetría de un ducto**: un oleoducto simulado de 120 km con sensores, alarmas y detección de fugas. Le abrís una fuga y el sistema la ubica en unos 20 segundos (`Python` `FastAPI` `MQTT` `Modbus` `PostgreSQL`). **[Probar la demo](https://martinquevedo01.github.io/vaca-muerta-telemetry/)** · [Código](https://github.com/MartinQuevedo01/vaca-muerta-telemetry)
 - **Salones de Fiestas**: gestión de un salón de eventos, con agenda, presupuestos en PDF, señas y pagos, invitados y mesas, y tablero de ingresos (`Laravel` `PHP` `SQLite`). **[Probar la demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Código](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
 - **Heladería**: control de stock con una lista enlazada programada desde cero. Tiene versión de escritorio para Windows y una demo web que muestra cómo cambian los punteros (`C#` `.NET` `Windows Forms`). **[Probar la demo](https://martinquevedo01.github.io/Heladeria/)** · [Código](https://github.com/MartinQuevedo01/Heladeria)
@@ -93,8 +94,9 @@ Before that, I built internal systems at ObSBA.
 
 #### Public projects
 
-You can try them in your browser, with nothing to install. The first one is available in English; the other two are in Spanish.
+You can try them in your browser, with nothing to install. The first two are available in English; the other two are in Spanish.
 
+- **En marcha** ("up and running"): maintenance for a gas plant. It shows which unit is down, who is repairing it and which part is missing, and technicians record their work on a phone that keeps going without a signal (`React` `Node.js` `TypeScript` `PostgreSQL`). **[Live demo](https://martinquevedo01.github.io/en-marcha/?lang=en)** · [Code](https://github.com/MartinQuevedo01/en-marcha)
 - **Pipeline telemetry**: a simulated 120 km oil pipeline with sensors, alarms and leak detection. Open a leak and the system locates it in about 20 seconds (`Python` `FastAPI` `MQTT` `Modbus` `PostgreSQL`). **[Live demo](https://martinquevedo01.github.io/vaca-muerta-telemetry/?lang=en)** · [Code](https://github.com/MartinQuevedo01/vaca-muerta-telemetry)
 - **Salones de Fiestas**: management system for an event venue, with a booking calendar, PDF quotes, deposits and payments, guest lists and seating, and an income dashboard (`Laravel` `PHP` `SQLite`). **[Live demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Code](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
 - **Heladería**: stock control for an ice cream shop, built on a linked list written from scratch. It has a Windows desktop version and a web demo that shows how the pointers change (`C#` `.NET` `Windows Forms`). **[Live demo](https://martinquevedo01.github.io/Heladeria/)** · [Code](https://github.com/MartinQuevedo01/Heladeria)
