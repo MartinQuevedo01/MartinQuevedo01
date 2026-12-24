@@ -7,7 +7,7 @@ Desarrollo sistemas empresariales, productos SaaS y aplicaciones web desde hace 
 - 💼 Desarrollador full stack en el área de Sistemas de una empresa agroindustrial.
 - 🏢 Founder & PM de **itu.devs**, donde desarrollamos software a medida para pymes.
 - 🎓 Técnico Superior en Desarrollo de Software (CRUI). Estudio Ingeniería en Sistemas Informáticos en la UAI.
-- 📍 Argentina.
+- 📍 Argentina · [LinkedIn](https://www.linkedin.com/in/franco-martin-quevedo-ba39381ba/)
 
 ## Experiencia
 
@@ -30,9 +30,17 @@ Antes desarrollé sistemas internos en ObSBA.
 
 **También trabajo con:** `Django` `Flask` `SQLAlchemy` `VB.NET` `Streamlit` `Bootstrap` `Firebase` `Figma` `Docker` `Nginx` `Caddy` `GitHub Actions` `Linux` `Windows Server` `PowerShell`
 
+## Proyectos públicos
+
+Se pueden probar desde el navegador, sin instalar nada:
+
+- **Telemetría de un ducto**: un oleoducto simulado de 120 km con sensores, alarmas y detección de fugas. Le abrís una fuga y el sistema la ubica en unos 20 segundos (`Python` `FastAPI` `MQTT` `Modbus` `PostgreSQL`). **[Probar la demo](https://martinquevedo01.github.io/vaca-muerta-telemetry/)** · [Código](https://github.com/MartinQuevedo01/vaca-muerta-telemetry)
+- **Salones de Fiestas**: gestión de un salón de eventos, con agenda, presupuestos en PDF, señas y pagos, invitados y mesas, y tablero de ingresos (`Laravel` `PHP` `SQLite`). **[Probar la demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Código](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
+- **Heladería**: control de stock con una lista enlazada programada desde cero. Tiene versión de escritorio para Windows y una demo web que muestra cómo cambian los punteros (`C#` `.NET` `Windows Forms`). **[Probar la demo](https://martinquevedo01.github.io/Heladeria/)** · [Código](https://github.com/MartinQuevedo01/Heladeria)
+
 ## Proyectos destacados
 
-Casi todo lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos. Los que podés probar en línea están en [Proyectos públicos](#proyectos-públicos).
+El resto de lo que hago está en repos privados, así que acá cuento qué es cada proyecto, sin código ni datos internos.
 
 **Productos**
 
@@ -58,13 +66,6 @@ Casi todo lo que hago está en repos privados, así que acá cuento qué es cada
 
 - **Oeste Growers Club (OGC)**: mi primer desarrollo y mi primer proyecto colaborativo en producción. Lo planificamos a medida en Figma, detalle por detalle, y lo replicamos para una ONG cannábica que fue nuestro primer cliente pago. Hecho en equipo con [0220facu](https://github.com/0220facu) e [ileanagomez](https://github.com/ileanagomez) (`React` `Vite` `Bootstrap` `Firebase`).
 
-## Proyectos públicos
-
-Estos dos se pueden probar desde el navegador, sin instalar nada:
-
-- **Salones de Fiestas**: gestión de un salón de eventos, con agenda, presupuestos en PDF, señas y pagos, invitados y mesas, y tablero de ingresos (`Laravel` `PHP` `SQLite`). **[Probar la demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Código](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
-- **Heladería**: control de stock con una lista enlazada programada desde cero. Tiene versión de escritorio para Windows y una demo web que muestra cómo cambian los punteros (`C#` `.NET` `Windows Forms`). **[Probar la demo](https://martinquevedo01.github.io/Heladeria/)** · [Código](https://github.com/MartinQuevedo01/Heladeria)
-
 ---
 
 <details>
@@ -77,7 +78,7 @@ I've been building enterprise systems, SaaS products and web applications for ov
 - 💼 Full stack developer in the IT department of an agribusiness company.
 - 🏢 Founder & PM at **itu.devs**, where we build custom software for small and medium businesses.
 - 🎓 Software Development technician (CRUI), currently studying Information Systems Engineering at UAI.
-- 📍 Argentina.
+- 📍 Argentina · [LinkedIn](https://www.linkedin.com/in/franco-martin-quevedo-ba39381ba/)
 
 #### Experience
 
@@ -90,9 +91,17 @@ At my current job:
 
 Before that, I built internal systems at ObSBA.
 
+#### Public projects
+
+You can try them in your browser, with nothing to install. The first one is available in English; the other two are in Spanish.
+
+- **Pipeline telemetry**: a simulated 120 km oil pipeline with sensors, alarms and leak detection. Open a leak and the system locates it in about 20 seconds (`Python` `FastAPI` `MQTT` `Modbus` `PostgreSQL`). **[Live demo](https://martinquevedo01.github.io/vaca-muerta-telemetry/?lang=en)** · [Code](https://github.com/MartinQuevedo01/vaca-muerta-telemetry)
+- **Salones de Fiestas**: management system for an event venue, with a booking calendar, PDF quotes, deposits and payments, guest lists and seating, and an income dashboard (`Laravel` `PHP` `SQLite`). **[Live demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Code](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
+- **Heladería**: stock control for an ice cream shop, built on a linked list written from scratch. It has a Windows desktop version and a web demo that shows how the pointers change (`C#` `.NET` `Windows Forms`). **[Live demo](https://martinquevedo01.github.io/Heladeria/)** · [Code](https://github.com/MartinQuevedo01/Heladeria)
+
 #### Featured projects
 
-Most of my work lives in private repos, so here is what each project is about, with no code or internal data. The tech stack for each one is listed in the Spanish version above.
+The rest of my work lives in private repos, so here is what each project is about, with no code or internal data. The tech stack for each one is listed in the Spanish version above.
 
 **Products**
 
@@ -117,12 +126,5 @@ Most of my work lives in private repos, so here is what each project is about, w
 **Early projects**
 
 - **Oeste Growers Club (OGC)**: my first project and my first collaborative project in production. We designed it in Figma down to the last detail and then adapted it for a cannabis NGO, our first paying client. Built with [0220facu](https://github.com/0220facu) and [ileanagomez](https://github.com/ileanagomez).
-
-#### Public projects
-
-You can try both in your browser, with nothing to install (the apps are in Spanish):
-
-- **Salones de Fiestas**: management system for an event venue, with a booking calendar, PDF quotes, deposits and payments, guest lists and seating, and an income dashboard (`Laravel` `PHP` `SQLite`). **[Live demo](https://martinquevedo01.github.io/Salones-de-Fiestas/)** · [Code](https://github.com/MartinQuevedo01/Salones-de-Fiestas)
-- **Heladería**: stock control for an ice cream shop, built on a linked list written from scratch. It has a Windows desktop version and a web demo that shows how the pointers change (`C#` `.NET` `Windows Forms`). **[Live demo](https://martinquevedo01.github.io/Heladeria/)** · [Code](https://github.com/MartinQuevedo01/Heladeria)
 
 </details>
